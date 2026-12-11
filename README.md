@@ -48,3 +48,8 @@ Parents navigating a hard moment with their kid. Teachers looking for language f
 ---
 
 Created By OfTh3Sea.
+
+## Built with
+
+HTML, CSS, and JavaScript in a single file, playable in the browser. Designed and directed by Merissa Fisher, built with AI assistance (Claude).
+
